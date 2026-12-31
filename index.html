@@ -20,5 +20,24 @@
     if (m) sessionStorage.setItem('cukur.saveName', String(m).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 24));
   } catch (e) { /* no storage */ }
 </script>
+    <style>
+      /* the game is landscape-only; on a phone held upright the app lays out off-screen
+         and the screen looks black, so say plainly what to do (owner's report, 31/12 08:13) */
+      #cukur-rotate { position: fixed; inset: 0; background: #0A0A0A; color: #EDEDED;
+        display: none; flex-direction: column; align-items: center; justify-content: center;
+        gap: 14px; padding: 24px; text-align: center; direction: rtl; z-index: 2147483647;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+      #cukur-rotate .ic { font-size: 46px; line-height: 1; }
+      #cukur-rotate .t { font-size: 18px; font-weight: 800; }
+      #cukur-rotate .s { font-size: 13px; color: #9A9A9A; line-height: 1.7; max-width: 300px; }
+      @media (orientation: portrait) and (max-width: 900px) {
+        #cukur-rotate { display: flex; }
+      }
+    </style>
+    <div id="cukur-rotate">
+      <div class="ic">&#128241;&#8635;</div>
+      <div class="t">لف الموبايل بالعرض</div>
+      <div class="s">اللعبة بتشتغل بالعرض بس. لفّ الجهاز أفقي وهتلاقي اللعبة فتحت.</div>
+    </div>
   </body>
 </html>
