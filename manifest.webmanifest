@@ -1,12 +1,12 @@
 {
   "name": "Çukur: Boardroom XI",
-  "short_name": "Çukur XI",
+  "short_name": "Çukur Boardroom XI",
   "description": "Çukur: Boardroom XI — Football Club Owner Tycoon. مالك نادي كرة قدم: الدوري، الكأس، أفريقيا، والانتقالات",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
-  "display": "fullscreen",
+  "display": "standalone",
   "display_override": [
     "fullscreen",
     "standalone"
@@ -48,5 +48,6 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "orientation": "landscape"
 }
