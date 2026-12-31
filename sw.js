@@ -1,6 +1,6 @@
 // the offline shell. the cache name carries the build's generation so a new deploy can never be
 // served out of an old cache, and navigation + gen.json always try the network first.
-const VER = 'cukur-1572';
+const VER = 'cukur-1570';
 const SHELL = [
     './', './index.html', './manifest.webmanifest',
     './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png',
